@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Photo App</title>
+</head>
+
+    <style>
+        body {background-color:rgb(0, 255, 221);font-family: algerian, sans-serif; margin: 50px;}
+        img {width: 550px;height: auto;border-radius: 10px;margin-top: 10px;}
+        section {margin-bottom: 50px;}
+        li {margin-bottom: 20px;}
+        button {padding: 8px 15px;cursor: pointer;}
+    </style>
+<body>
+    <main>
+
+        <section>
+            <h1>Car Photo App</h1>
+            <h2>Photos of Different Cars</h2>
+            <p>See more <a target="_blank" href="https://www.pexels.com/search/cars/"> car photos </a>in our gallery.</p>
+
+            <p>
+                In this webpage you will see different
+                <a target="_blank"
+                   href="https://en.wikipedia.org/wiki/Car_classification">
+                    types and brands of cars
+                </a>.
+            </p>
+
+            <figure>
+                <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7"
+                     alt="A beautiful sports car">
+                <figcaption>
+                    <em>Cars need continuous</em>
+                    <strong>maintenance.</strong>
+                </figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Some Brands of Cars</h2>
+
+            <p>In this section we will see different brands of cars:</p>
+
+            <ul>
+                <li>
+                    Mercedes-Benz
+                    <br>
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70"
+                         alt="Mercedes-Benz">
+                </li>
+
+                <li>
+                    Ferrari
+                    <br>
+                    <img src="https://images.unsplash.com/photo-1592198084033-aade902d1aae"
+                         alt="Ferrari">
+                </li>
+
+                <li>
+                    Toyota
+                    <br>
+                    <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d"
+                         alt="Toyota">
+                </li>
+
+                <li>
+                    Ford
+                    <br>
+                    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7"
+                         alt="Ford Mustang">
+                </li>
+
+                <li>
+                    Lamborghini
+                    <br>
+                    <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b"
+                         alt="Lamborghini">
+                </li>
+
+                <li>
+                    BMW
+                    <br>
+                    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e"
+                         alt="BMW">
+                </li>
+
+                <li>
+                    Tesla
+                    <br>
+                    <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89"
+                         alt="Tesla">
+                </li>
+            </ul>
+
+           <h2>Some Types of Cars</h2>
+
+<p>In this part we will learn about different types of cars.</p>
+
+<ol>
+    <li>
+        Truck
+        <br>
+        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b"
+             alt="Truck">
+    </li>
+
+    <li>
+        SUV
+        <br>
+        <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a"
+             alt="SUV">
+    </li>
+
+    <li>
+        Sports Car
+        <br>
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7"
+             alt="Sports Car">
+    </li>
+
+    <li>
+        Electric Car
+        <br>
+        <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89"
+             alt="Electric Car">
+    </li>
+
+    <li>
+        Bus
+        <br>
+        <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957"
+             alt="Bus">
+    </li>
+    <li>
+    Heavy-Duty Cargo Truck
+    <br>
+    <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7"
+         alt="Heavy Cargo Truck">
+</li>
+</ol>
+        </section>
+
+        <section>
+            <h3>Car Form</h3>
+
+            <form>
+                <fieldset>
+                    <legend>Is your car old or new?</legend>
+
+                    <label>
+                        <input checked
+                               type="radio"
+                               name="old-new"
+                               value="old">
+                        Old
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                               name="old-new"
+                               value="new">
+                        New
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Car's Performance</legend>
+
+                    <input type="checkbox"
+                           id="normal"
+                           value="normal">
+                    <label for="normal">Normal</label>
+
+                    <input type="checkbox"
+                           id="fast"
+                           value="fast">
+                    <label for="fast">Fast</label>
+
+                    <input type="checkbox"
+                           id="strength"
+                           value="strength">
+                    <label for="strength">Strong</label>
+
+                    <input type="checkbox"
+                           id="both"
+                           value="both">
+                    <label for="both">Both</label>
+                </fieldset>
+
+                <input type="text"
+                       name="carPhotoURL"
+                       placeholder="Car photo URL"
+                       required>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <footer>
+            <p>
+                No Copyright — Made by
+                <a target="_blank"
+                   href="https://github.com/muluken-gashaw">
+                    Muluken Gashaw
+                </a>
+            </p>
+        </footer>
+
+    </main>
+</body>
+</html>
